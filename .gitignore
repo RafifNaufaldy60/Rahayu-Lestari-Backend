@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Hasil build
+dist/
+dist-ssr/
+
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Konfigurasi Vercel lokal
+.vercel/
+
+# Log
+logs/
+*.log
+
+# Hasil pengujian
+coverage/
+playwright-report/
+test-results/
+
+# File sementara
+.tmp-approval/
+.tmp-auth/
+
+# Cache
+.vite/
+*.tsbuildinfo
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Backup database
+backup*.sql
+*backup*.sql
+*.dump
+*.backup
+
+# Catatan kerja lokal
+CODEX-LANJUTAN.md
+
+/docs/account-inspection.json

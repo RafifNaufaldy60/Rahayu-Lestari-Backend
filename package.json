@@ -1,0 +1,48 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "API Bank Sampah Digital dengan Express dan PostgreSQL Neon",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/unit.test.js",
+    "test:integration": "node --test test/integration.test.js",
+    "test:regression": "node --test test/regression.test.js",
+    "test:payout": "node --test test/payout.test.js",
+    "test:approval": "node --test test/approval.test.js",
+    "test:lockout": "node --test test/lockout.test.js",
+    "test:postman": "node --test test/postman.test.js",
+    "test:postman:integration": "node scripts/test-postman.js",
+    "check": "node scripts/check.js",
+    "db:inspect": "node scripts/inspect-db.js",
+    "db:inspect:accounts": "node scripts/inspect-accounts.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:verify": "node scripts/verify-db.js",
+    "create:pengelola": "node scripts/create-manager.js",
+    "bootstrap:ketua": "node scripts/bootstrap-chairs.js",
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "test:lockout:unit": "node --test test/lockout-contract.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=24.19.0 <25"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    }
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "exceljs": "4.4.0",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}
